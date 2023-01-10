@@ -4,3 +4,4 @@
 |2023.01.09|[2023 KAKAO BLIND](https://school.programmers.co.kr/learn/courses/30/lessons/150370)|Lv.1|구현 / 날짜로 풀걸 그랬다|
 |2023.01.09|[N-Queen](https://www.acmicpc.net/problem/9663)|G4|백트래킹|
 |2023.01.10|[2022 TECH INTERNSHIP](https://school.programmers.co.kr/learn/courses/30/lessons/118670)|Lv.4|구현 /[해설](https://tech.kakao.com/2022/07/13/2022-coding-test-summer-internship/)|
+|2023.01.10|[먹을 것인가 먹힐 것인가](https://www.acmicpc.net/problem/7795)|S3|투포인터|
