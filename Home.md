@@ -5,3 +5,5 @@
 |2023.01.09|[N-Queen](https://www.acmicpc.net/problem/9663)|G4|백트래킹|
 |2023.01.10|[2022 TECH INTERNSHIP](https://school.programmers.co.kr/learn/courses/30/lessons/118670)|Lv.4|구현 /[해설](https://tech.kakao.com/2022/07/13/2022-coding-test-summer-internship/)|
 |2023.01.10|[먹을 것인가 먹힐 것인가](https://www.acmicpc.net/problem/7795)|S3|투포인터|
+|2023.01.12|[소수찾기](https://school.programmers.co.kr/learn/courses/30/lessons/42839)|Lv.2|완전탐색|
+|2023.01.12|[카펫](https://school.programmers.co.kr/learn/courses/30/lessons/42842)|Lv.2|완전탐색|
