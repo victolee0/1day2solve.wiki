@@ -7,3 +7,5 @@
 |2023.01.10|[먹을 것인가 먹힐 것인가](https://www.acmicpc.net/problem/7795)|S3|투포인터|
 |2023.01.12|[소수찾기](https://school.programmers.co.kr/learn/courses/30/lessons/42839)|Lv.2|완전탐색|
 |2023.01.12|[카펫](https://school.programmers.co.kr/learn/courses/30/lessons/42842)|Lv.2|완전탐색|
+|2023.01.13|[전화번호 목록](https://school.programmers.co.kr/learn/courses/30/lessons/42577)|Lv.2|해시|
+|2023.01.13|[더 맵게](https://school.programmers.co.kr/learn/courses/30/lessons/42626)|Lv.2|Heap|
