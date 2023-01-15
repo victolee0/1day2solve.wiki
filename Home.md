@@ -11,3 +11,5 @@
 |2023.01.13|[더 맵게](https://school.programmers.co.kr/learn/courses/30/lessons/42626)|Lv.2|Heap|
 |2023.01.14|[타겟 넘버](https://school.programmers.co.kr/learn/courses/30/lessons/43165)|Lv.2|DFS/BFS|
 |2023.01.14|[게임 맵 최단거리](https://school.programmers.co.kr/learn/courses/30/lessons/1844)|Lv.2|DFS/BFS|
+|2023.01.16|[DFS와 BFS](https://www.acmicpc.net/problem/1260)|S2|DFS/BFS|
+|2023.01.16|[파일 정리](https://www.acmicpc.net/problem/20291)|S3|정렬|
