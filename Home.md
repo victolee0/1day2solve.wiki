@@ -13,3 +13,5 @@
 |2023.01.14|[게임 맵 최단거리](https://school.programmers.co.kr/learn/courses/30/lessons/1844)|Lv.2|DFS/BFS|
 |2023.01.16|[DFS와 BFS](https://www.acmicpc.net/problem/1260)|S2|DFS/BFS|
 |2023.01.16|[파일 정리](https://www.acmicpc.net/problem/20291)|S3|정렬|
+|2023.01.17|[줄 세우기](https://www.acmicpc.net/problem/2252)|G3|위상정렬|
+|2023.01.17|[ACM CRAFT](https://www.acmicpc.net/problem/1005)|G3|위상정렬|
