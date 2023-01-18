@@ -15,3 +15,5 @@
 |2023.01.16|[파일 정리](https://www.acmicpc.net/problem/20291)|S3|정렬|
 |2023.01.17|[줄 세우기](https://www.acmicpc.net/problem/2252)|G3|위상정렬|
 |2023.01.17|[ACM CRAFT](https://www.acmicpc.net/problem/1005)|G3|위상정렬|
+|2023.01.18|[직각삼각형](https://www.acmicpc.net/problem/4153)|B3|수학|
+|2023.01.18|[RGB거리](https://www.acmicpc.net/problem/1149)|S1|DP|
